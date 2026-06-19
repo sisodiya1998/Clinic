@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title id="page-title">MediCare Clinic — Your Trusted Health Partner</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="MediCare Clinic offers expert medical care with experienced doctors. Book appointments online for General Medicine, Pediatrics, Gynecology, Orthopedics, ENT, and more."/>
+  <meta name="keywords" content="clinic, hospital, doctor, appointment, medical, health, specialist, pediatrics, gynecology, orthopedic, ENT"/>
+  <meta name="author" content="MediCare Clinic"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://medicareclinic.example.com/"/>
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website"/>
+  <meta property="og:title"       content="MediCare Clinic — Your Trusted Health Partner"/>
+  <meta property="og:description" content="Expert medical care with online appointment booking."/>
+  <meta property="og:url"         content="https://medicareclinic.example.com/"/>
+  <meta property="og:image"       content="https://medicareclinic.example.com/og-image.jpg"/>
+  <meta name="twitter:card"       content="summary_large_image"/>
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json"/>
+  <meta name="theme-color" content="#1a6fc4"/>
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><rect width='180' height='180' rx='40' fill='%231a6fc4'/><text x='90' y='125' font-size='90' text-anchor='middle' fill='white'>⚕</text></svg>"/>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet"/>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css"/>
+
+  <!-- Schema.org Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "MediCare Clinic",
+    "description": "Your trusted healthcare partner offering expert medical care.",
+    "url": "https://medicareclinic.example.com",
+    "telephone": "+91-9876543210",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Health Avenue",
+      "addressLocality": "Agra",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "282001",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "09:00", "closes": "15:00" }
+    ],
+    "medicalSpecialty": ["GeneralPractice","Pediatrics","Gynecology","Orthopedic Surgery","Otolaryngology"]
+  }
+  </script>
+</head>
+<body>
+
+<!-- =================== HEADER =================== -->
+<header id="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="#hero" class="logo" aria-label="MediCare Home">
+        <div class="logo-icon">⚕</div>
+        <div class="logo-text">
+          <strong id="header-clinic-name">MediCare Clinic</strong>
+          <span>Your Health, Our Priority</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#hero" class="active">Home</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#services">Services</a>
+        <a href="#appointment">Appointment</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-cta">
+        <a href="#appointment" class="btn btn-primary">Book Now</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+  <a href="#hero">🏠 Home</a>
+  <a href="#about">ℹ️ About</a>
+  <a href="#doctors">👨‍⚕️ Doctors</a>
+  <a href="#services">🏥 Services</a>
+  <a href="#appointment">📅 Book Appointment</a>
+  <a href="#tips">💡 Health Tips</a>
+  <a href="#contact">📞 Contact</a>
+  <a href="admin.html" style="color:var(--blue-600)">🔐 Admin Panel</a>
+</nav>
+
+<!-- =================== HERO =================== -->
+<section id="hero" aria-labelledby="hero-heading">
+  <div class="hero-bg-circles" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow">⚕ Trusted Healthcare Since 2005</div>
+        <h1 id="hero-heading">Expert Care for <em>Every Family</em> Member</h1>
+        <p>We bring together experienced specialists and modern diagnostics to deliver compassionate, comprehensive healthcare — right in your neighbourhood.</p>
+        <div class="hero-buttons">
+          <a href="#appointment" class="btn btn-primary" style="background:white;color:var(--blue-700);">📅 Book Appointment</a>
+          <a href="tel:+919876543210" class="btn btn-outline" style="border-color:rgba(255,255,255,.5);color:white;" id="hero-call-btn">📞 Call Now</a>
+          <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="btn btn-green" id="hero-wa-btn">💬 WhatsApp</a>
+          <button class="btn btn-outline" style="border-color:rgba(255,255,255,.3);color:rgba(255,255,255,.85);" id="install-btn" hidden>📲 Install App</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>20+</strong><span>Years Experience</span></div>
+          <div class="stat"><strong>15K+</strong><span>Patients Served</span></div>
+          <div class="stat"><strong>12+</strong><span>Specialists</span></div>
+          <div class="stat"><strong>24/7</strong><span>Emergency</span></div>
+        </div>
+      </div>
+      <div class="hero-image-wrap" aria-hidden="true">
+        <div class="hero-image-card">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=480&q=80" alt="Doctor at MediCare Clinic" width="480" height="440" loading="eager"/>
+          <div class="hero-badge">
+            <div class="dot"></div>
+            <strong>Doctors available now</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== ABOUT =================== -->
+<section id="about" class="section-pad" aria-labelledby="about-heading">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap fade-up">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=600&q=80" alt="Inside MediCare Clinic" width="600" height="400" loading="lazy"/>
+        </div>
+        <div class="about-accents">
+          <strong>20+</strong>
+          <span>Years of<br>Trusted Care</span>
+        </div>
+      </div>
+      <div class="about-content fade-up">
+        <div class="eyebrow-wrap"><span class="eyebrow">About Us</span></div>
+        <h2 id="about-heading">A Clinic Built on Compassion &amp; Expertise</h2>
+        <p>Founded in 2005, MediCare Clinic has grown into a trusted healthcare institution serving thousands of families. Our multidisciplinary team of experienced physicians delivers personalised care using the latest medical technology.</p>
+        <p>We believe that quality healthcare should be accessible to everyone. From routine check-ups to complex specialist consultations, we are your one-stop health destination.</p>
+        <div class="about-features">
+          <div class="about-feature"><div class="icon">🏆</div><div><h4>NABH Accredited</h4><p>Certified quality standards</p></div></div>
+          <div class="about-feature"><div class="icon">🔬</div><div><h4>Modern Diagnostics</h4><p>Latest lab equipment</p></div></div>
+          <div class="about-feature"><div class="icon">🚑</div><div><h4>24/7 Emergency</h4><p>Round-the-clock care</p></div></div>
+          <div class="about-feature"><div class="icon">💊</div><div><h4>In-house Pharmacy</h4><p>All medicines available</p></div></div>
+        </div>
+        <a href="#appointment" class="btn btn-primary">Book a Consultation</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== DOCTORS =================== -->
+<section id="doctors" class="section-pad" aria-labelledby="doctors-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="eyebrow">Our Team</span>
+      <h2 id="doctors-heading">Meet Our Specialists</h2>
+      <p>Experienced, compassionate doctors dedicated to your wellbeing.</p>
+    </div>
+    <div class="doctors-grid" id="doctors-grid">
+      <!-- populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- =================== SERVICES =================== -->
+<section id="services" class="section-pad" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="eyebrow">What We Offer</span>
+      <h2 id="services-heading">Our Medical Services</h2>
+      <p>Comprehensive healthcare across all major specialties.</p>
+    </div>
+    <div class="services-grid" id="services-grid">
+      <!-- populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- =================== APPOINTMENT =================== -->
+<section id="appointment" class="section-pad" aria-labelledby="appt-heading">
+  <div class="container">
+    <div class="appt-wrapper">
+      <div class="appt-info fade-up">
+        <span class="eyebrow" style="background:rgba(255,255,255,.15);color:var(--blue-100);border-color:rgba(255,255,255,.25);">Book Online</span>
+        <h2 id="appt-heading" style="color:white;margin-top:12px;">Reserve Your Appointment in Minutes</h2>
+        <p>Skip the queue. Choose your doctor, pick a time slot, and we'll confirm your booking instantly.</p>
+        <div class="appt-highlights">
+          <div class="appt-hl"><div class="hl-icon">⚡</div>Instant confirmation via WhatsApp</div>
+          <div class="appt-hl"><div class="hl-icon">🔔</div>Reminder sent 1 hour before</div>
+          <div class="appt-hl"><div class="hl-icon">🔄</div>Easy rescheduling anytime</div>
+          <div class="appt-hl"><div class="hl-icon">🔒</div>Your data is private & secure</div>
+        </div>
+      </div>
+      <div class="appt-form-card fade-up">
+        <h3>📅 New Appointment</h3>
+        <div id="appt-msg" class="form-msg" role="alert"></div>
+        <form id="appt-form" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="pt-name">Patient Name *</label>
+              <input type="text" id="pt-name" placeholder="Full name" required/>
+            </div>
+            <div class="form-group">
+              <label for="pt-mobile">Mobile Number *</label>
+              <input type="tel" id="pt-mobile" placeholder="+91 98765 43210" required/>
+            </div>
+            <div class="form-group">
+              <label for="pt-age">Age *</label>
+              <input type="number" id="pt-age" placeholder="Years" min="1" max="120" required/>
+            </div>
+            <div class="form-group">
+              <label for="pt-gender">Gender *</label>
+              <select id="pt-gender" required>
+                <option value="">Select gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="pt-doctor">Select Doctor *</label>
+              <select id="pt-doctor" required>
+                <option value="">Choose a doctor</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="pt-date">Preferred Date *</label>
+              <input type="date" id="pt-date" required/>
+            </div>
+            <div class="form-group full">
+              <div class="slots-label">Select Time Slot *</div>
+              <div class="slot-grid" id="slot-grid">
+                <div class="slot-divider" style="grid-column:1/-1">Morning</div>
+                <button type="button" class="slot-btn" data-slot="09:00 AM">09:00 AM</button>
+                <button type="button" class="slot-btn" data-slot="09:30 AM">09:30 AM</button>
+                <button type="button" class="slot-btn" data-slot="10:00 AM">10:00 AM</button>
+                <button type="button" class="slot-btn" data-slot="10:30 AM">10:30 AM</button>
+                <button type="button" class="slot-btn" data-slot="11:00 AM">11:00 AM</button>
+                <button type="button" class="slot-btn" data-slot="11:30 AM">11:30 AM</button>
+                <div class="slot-divider" style="grid-column:1/-1">Afternoon</div>
+                <button type="button" class="slot-btn" data-slot="02:00 PM">02:00 PM</button>
+                <button type="button" class="slot-btn" data-slot="02:30 PM">02:30 PM</button>
+                <button type="button" class="slot-btn" data-slot="03:00 PM">03:00 PM</button>
+                <button type="button" class="slot-btn" data-slot="03:30 PM">03:30 PM</button>
+                <button type="button" class="slot-btn" data-slot="04:00 PM">04:00 PM</button>
+                <button type="button" class="slot-btn" data-slot="04:30 PM">04:30 PM</button>
+              </div>
+              <input type="hidden" id="pt-slot" required/>
+            </div>
+            <div class="form-group full">
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">📅 Book Appointment</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== INQUIRY =================== -->
+<section id="inquiry" class="section-pad" aria-labelledby="inquiry-heading">
+  <div class="container">
+    <div class="inquiry-inner">
+      <div class="inquiry-content fade-up">
+        <span class="eyebrow">Get in Touch</span>
+        <h2 id="inquiry-heading">Have Questions? We're Here</h2>
+        <p>Reach out with any health query, feedback, or concern. Our team will respond within a few hours.</p>
+        <div class="contact-chips">
+          <div class="chip"><span class="chip-icon">📞</span><span id="chip-phone">+91 98765 43210</span></div>
+          <div class="chip"><span class="chip-icon">💬</span><span id="chip-wa">WhatsApp Us Anytime</span></div>
+          <div class="chip"><span class="chip-icon">📍</span><span id="chip-addr">123 Health Avenue, Agra, UP 282001</span></div>
+        </div>
+      </div>
+      <div class="inquiry-form-card fade-up">
+        <h3>✉️ Send a Message</h3>
+        <div id="inq-msg" class="form-msg" role="alert"></div>
+        <form id="inq-form" novalidate>
+          <div class="form-group" style="margin-bottom:14px;">
+            <label for="inq-name">Your Name *</label>
+            <input type="text" id="inq-name" placeholder="Full name" required/>
+          </div>
+          <div class="form-group" style="margin-bottom:14px;">
+            <label for="inq-mobile">Mobile Number *</label>
+            <input type="tel" id="inq-mobile" placeholder="+91 98765 43210" required/>
+          </div>
+          <div class="form-group" style="margin-bottom:16px;">
+            <label for="inq-msg-field">Message *</label>
+            <textarea id="inq-msg-field" rows="4" placeholder="Describe your query..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== HEALTH TIPS =================== -->
+<section id="tips" class="section-pad" aria-labelledby="tips-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="eyebrow">Wellness</span>
+      <h2 id="tips-heading">Health Tips for You</h2>
+      <p>Simple habits that make a big difference to your long-term health.</p>
+    </div>
+    <div class="tips-grid" id="tips-grid">
+      <!-- populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- =================== TESTIMONIALS =================== -->
+<section id="testimonials" class="section-pad" aria-labelledby="testi-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="eyebrow">Patient Stories</span>
+      <h2 id="testi-heading">What Our Patients Say</h2>
+      <p>Real experiences from the families we care for.</p>
+    </div>
+    <div class="testi-grid" id="testi-grid">
+      <!-- populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- =================== GALLERY =================== -->
+<section id="gallery" class="section-pad" aria-labelledby="gallery-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="eyebrow">Our Facility</span>
+      <h2 id="gallery-heading">Clinic Gallery</h2>
+      <p>Modern infrastructure designed for patient comfort and clinical excellence.</p>
+    </div>
+    <div class="gallery-grid" id="gallery-grid">
+      <!-- populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- =================== FAQ =================== -->
+<section id="faq" class="section-pad" aria-labelledby="faq-heading">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faq-heading">Common Questions</h2>
+      <p>Everything you need to know before your visit.</p>
+    </div>
+    <div class="faq-list" id="faq-list">
+      <!-- populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- =================== CONTACT =================== -->
+<section id="contact" class="section-pad" aria-labelledby="contact-heading">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info fade-up">
+        <span class="eyebrow">Find Us</span>
+        <h2 id="contact-heading">Visit Us Today</h2>
+        <p>We're conveniently located in the heart of the city. Walk in or call ahead to secure your slot.</p>
+        <div class="contact-items">
+          <div class="contact-item"><div class="ci-icon">📞</div><div class="ci-text"><strong id="ci-phone">+91 98765 43210</strong><span>Mon–Sat 9 AM – 8 PM</span></div></div>
+          <div class="contact-item"><div class="ci-icon">💬</div><div class="ci-text"><strong>WhatsApp</strong><span id="ci-wa">+91 98765 43210</span></div></div>
+          <div class="contact-item"><div class="ci-icon">✉️</div><div class="ci-text"><strong id="ci-email">info@medicareclinic.example.com</strong><span>We reply within 4 hours</span></div></div>
+          <div class="contact-item"><div class="ci-icon">📍</div><div class="ci-text"><strong>Our Address</strong><span id="ci-addr">123 Health Avenue, Agra, UP 282001</span></div></div>
+        </div>
+      </div>
+      <div class="map-wrap fade-up">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56978.94929699895!2d77.97368919370627!3d27.176390949706095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39740d857c2f41b3%3A0x645a33e4a3c98b9f!2sAgra%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Clinic Location on Google Maps"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== FOOTER =================== -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#hero" class="logo" aria-label="MediCare Home">
+          <div class="logo-icon">⚕</div>
+          <div class="logo-text">
+            <strong id="footer-clinic-name">MediCare Clinic</strong>
+            <span>Your Health, Our Priority</span>
+          </div>
+        </a>
+        <p style="margin-top:16px;">Compassionate, expert healthcare for every member of your family — all under one roof.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#doctors">Our Doctors</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#appointment">Book Appointment</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">General Medicine</a></li>
+          <li><a href="#services">Child Specialist</a></li>
+          <li><a href="#services">Gynecology</a></li>
+          <li><a href="#services">Orthopedic</a></li>
+          <li><a href="#services">Emergency Care</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#contact" id="footer-phone">📞 +91 98765 43210</a></li>
+          <li><a href="#contact" id="footer-wa">💬 WhatsApp</a></li>
+          <li><a href="#contact" id="footer-email">✉️ info@medicareclinic.example.com</a></li>
+          <li><a href="admin.html">🔐 Admin Panel</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="footer-year"></span> <span id="footer-clinic-name2">MediCare Clinic</span>. All rights reserved.</p>
+      <div class="footer-socials" aria-label="Social Media">
+        <a href="#" class="social-btn" aria-label="Facebook">f</a>
+        <a href="#" class="social-btn" aria-label="Instagram">📷</a>
+        <a href="#" class="social-btn" aria-label="YouTube">▶</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Buttons -->
+<div class="float-btns" role="complementary" aria-label="Quick contact">
+  <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="float-btn float-wa" id="float-wa" aria-label="WhatsApp us">💬</a>
+  <a href="tel:+919876543210" class="float-btn float-call" id="float-call" aria-label="Call us">📞</a>
+</div>
+
+<!-- Scroll To Top -->
+<button id="scroll-top" aria-label="Scroll to top">↑</button>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close image">✕</button>
+  <img id="lightbox-img" src="" alt="Gallery image"/>
+</div>
+
+<!-- PWA Install Banner -->
+<div id="pwa-install" role="complementary" aria-label="Install app banner">
+  <p><strong>📲 Install MediCare App</strong>Access appointments, tips &amp; more offline.</p>
+  <div class="pwa-actions">
+    <button class="btn btn-primary" style="padding:8px 18px;font-size:.82rem;" id="pwa-install-btn">Install</button>
+    <button class="btn btn-outline" style="padding:8px 18px;font-size:.82rem;border-color:rgba(255,255,255,.3);color:rgba(255,255,255,.8);" id="pwa-dismiss">Later</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
